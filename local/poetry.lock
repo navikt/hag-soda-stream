@@ -1078,30 +1078,30 @@ files = [
 
 [[package]]
 name = "soda-bigquery"
-version = "4.28.0"
+version = "4.34.0"
 description = "Soda BigQuery V4"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "soda_bigquery-4.28.0-py3-none-any.whl", hash = "sha256:765eb8b24357d9c24eec8129f22e4ab98f4d17481ad58184e4cad978dff4d7cd"},
-    {file = "soda_bigquery-4.28.0.tar.gz", hash = "sha256:5ff9bd3ad43e2c1db47709920c673fac51b693dddafb617436cd72e19d30ea79"},
+    {file = "soda_bigquery-4.34.0-py3-none-any.whl", hash = "sha256:aeeeb5720fac4761b68f29a643bd972539fa53c9f01df8a0d7835a5150f7f06b"},
+    {file = "soda_bigquery-4.34.0.tar.gz", hash = "sha256:ac4c0aee0b8dacc565bb33ab6681a6ff4028bdf8025e6396618d981c78fec159"},
 ]
 
 [package.dependencies]
 google-cloud-bigquery = ">=2.25.0"
-soda-core = "4.28.0"
+soda-core = "4.34.0"
 
 [[package]]
 name = "soda-core"
-version = "4.28.0"
+version = "4.34.0"
 description = "Soda core library & CLI"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "soda_core-4.28.0-py3-none-any.whl", hash = "sha256:e6eabf6d110364d86ad8ea733bc25e2cfd8077963ac743afa03a7582287afb22"},
-    {file = "soda_core-4.28.0.tar.gz", hash = "sha256:a5d472fe2cd617a64eb758dd65442863ef9e455af95e18c1b0da2deef44471d7"},
+    {file = "soda_core-4.34.0-py3-none-any.whl", hash = "sha256:d7161860de16ebc8e7821a492c6f525467170f26037fecabf5d0ac05d3fb941e"},
+    {file = "soda_core-4.34.0.tar.gz", hash = "sha256:406a20d3aa07fe8ad8e6b7da651d66620ba8c7746dfa0898e146f271d4573751"},
 ]
 
 [package.dependencies]
@@ -1236,4 +1236,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-content-hash = "4c80bec5a7cb0409fd882cd83e417145b6531ddb2fc2aab03aa590c68789faba"
+content-hash = "dcba0a2426b0c29a9c17b4bd43291ae4c1691c9095dcc2b619a3c763ee463a49"
